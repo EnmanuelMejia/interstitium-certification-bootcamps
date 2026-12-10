@@ -6,9 +6,9 @@
 
 # Interstitium Labs — Certification Bootcamp Catalog
 
-An enterprise-grade platform of **683 interactive, adaptive certification-prep bootcamps** — part of the full Interstitium Labs catalog of **720 programs across 37 academies**: programming languages, web frameworks, developer tooling, CompTIA, AWS, Microsoft/Azure, Oracle, databases, Linux, cloud-native, security, government/NSA programs, data/AI, and career tracks.
+An enterprise-grade platform of interactive, adaptive certification-prep bootcamps — part of the full Interstitium Labs catalog of **685 programs · 37 courses · 722 total**, free end to end with no paywall, tutored by Noah AI & Genesis AI: programming languages, web frameworks, developer tooling, CompTIA, AWS, Microsoft/Azure, Oracle, databases, Linux, cloud-native, security, government/NSA programs, data/AI, and career tracks.
 
-**Live hub:** https://enmanueldmejia.com/bootcamps/
+**Live hub:** https://interstitiumlabs.dev/bootcamp-catalog/
 
 ## Architecture
 
@@ -16,7 +16,7 @@ One shared platform, zero per-path duplication:
 
 ```
 content/<slug>.json      # per-bootcamp practice content (schema: docs/content-schema.md)
-catalog.json             # definitive catalog: 671 bootcamps, groups, vendor info, catalog-node mappings
+catalog.json             # definitive catalog: bootcamps, groups, vendor info, catalog-node mappings
 engine/
   bootcamp.js            # shared engine: scenarios, adaptive drill queue, mastery (localStorage), timed simulation
   chat.js                # shared AI-practice-companion engine (keyword-heuristic feedback)
@@ -76,6 +76,8 @@ Routes: `enmanueldmejia.com/bootcamps/*`, `interstitiumlabs.dev/bootcamps/*`,
 
 `site/catalog-map.json` links every bootcamp URL to its catalog nodes on
 `interstitiumlabs.dev` and `learn.interstitiumlabs.dev` (paths, sequences,
-academies). The hub UI surfaces the same mapping per card.
+courses). The hub UI surfaces the same mapping per card.
 
 Built by [Interstitium Labs](https://interstitiumlabs.dev) — Enmanuel D. Mejia, Founder.
+
+Sister project, kept separate: [Interstitium Advisory](https://interstitiumadvisory.com) — principal-led consulting. Licensing: see [LICENSE](LICENSE) for the terms that currently govern this repository.
